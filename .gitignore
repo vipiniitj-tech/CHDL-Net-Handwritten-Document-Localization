@@ -1,0 +1,37 @@
+# Datasets and transferred data
+dataset/
+docling_transfer/
+docling_test_data.tar.gz
+
+# Model checkpoints and weights
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.pyc
+.ipynb_checkpoints/
+
+# Logs and temporary files
+logs/
+*.log
+*.pyyyy
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example

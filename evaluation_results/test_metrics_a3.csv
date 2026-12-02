@@ -1,0 +1,2 @@
+checkpoint,epoch,test_documents,threshold,test_loss,test_dice,test_iou
+best_ablation_a3.pth,9,120,0.5,0.030852852552197874,0.9644104332703471,0.931267055732507

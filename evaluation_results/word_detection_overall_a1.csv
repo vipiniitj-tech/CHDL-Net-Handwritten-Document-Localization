@@ -1,0 +1,9 @@
+Metric,Value
+Test documents,120
+True positives,7310
+False positives,602
+False negatives,1777
+Precision,0.9239130434782609
+Recall,0.804445911742049
+F1-score,0.8600505912112476
+Mean matched IoU,0.9174364978716018
